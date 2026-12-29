@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Residue Alignment Register — two symbolic modular tracks</title>
+<meta name="description" content="Explore intersections of two small integer residue tracks over one common period.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/residue-alignment-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to alignment bench</a>
+<header><span>RESIDUE / ALIGNMENT REGISTER</span><span>NUMBER STUDIES · PLATE 02</span></header>
+<main><section class="intro"><div><p class="label">TWO TRACKS / ONE SHARED PERIOD</p>
+<h1>Follow the marks.<br>Find the overlap.</h1><p>Each track marks the integers leaving a declared remainder
+on division by a small modulus. Compare the tracks over one shared repetition period,
+including cases where their marks never coincide. This is symbolic classroom arithmetic.</p></div>
+<img src="./art/register.svg" alt="Original two-track alignment illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / MODULAR TRACKS</p>
+<div class="plots"><figure><figcaption>Applied alignment</figcaption>
+<svg id="graph" viewBox="0 0 320 140" role="img" aria-label="Applied two residue tracks"></svg></figure>
+<figure><figcaption>Draft alignment</figcaption>
+<svg id="draft-graph" viewBox="0 0 320 140" role="img" aria-label="Draft two residue tracks"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / EXACT MARKS</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable mark table">
+<table><caption>Exact integer marks in one period</caption><thead><tr><th scope="col">Track</th>
+<th scope="col">Integer positions</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Each diagram spreads its own period from 0 at left to period−1 at right.
+Green circles are A, orange squares B, blue vertical lines their common marks. The numeric table is exact.</p>
+</section><aside><p class="label">MODULAR CONTROL / DRAFT</p>
+<label for="m">Modulus A (2–9)</label><input id="m" type="number" min="2" max="9" step="1" value="4">
+<label for="a">Remainder A</label><input id="a" type="number" min="0" max="3" step="1" value="1">
+<label for="n">Modulus B (2–9)</label><input id="n" type="number" min="2" max="9" step="1" value="6">
+<label for="b">Remainder B</label><input id="b" type="number" min="0" max="5" step="1" value="3">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study tracks</h2><div id="presets" class="presets"></div>
+<p>Each remainder must be between zero and one less than its modulus.
+Changing a modulus updates the associated input bound but does not silently change the remainder.
+Invalid drafts cannot be applied.</p></aside></div>
+<section class="notes"><h2>Read the alignment</h2><p>Reference: <a href="https://pi.math.cornell.edu/~hatcher/TN/TNbook.pdf">Cornell mathematics number theory notes</a>.
+Over the least common multiple period there is either one common mark or none.
+A common mark requires the two remainders to agree modulo the greatest common divisor.
+This bounded visual model has no practical systems purpose.</p></section>
+</main><footer>Independent arithmetic education · symbolic integers · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
