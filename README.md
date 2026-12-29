@@ -42,10 +42,14 @@ flowchart TD
 
 Serve site directory over HTTP. Runtime has no dependencies. Node24 npm test examines every bounded combination of moduli and residues. The independent oracle searches for the first common multiple by brute iteration; then scans every integer position in that period using direct remainder equality. It compares both actual tracks and shared marks, verifies gcd by divisor enumeration, and tests display-coordinate round trips, validity and snapshot contracts.
 
-Hosted browser fixture checks actual rendered marks and coordinates at four widths × two motion settings, native keyboard and touch, draft isolation, invalid remainder after modulus change, exact zero and last-position alignments, history, strict viewport and scrollable local table, custom404 and page errors. These are intended gates until actual hosted evidence.
+Hosted browser fixture checks actual rendered marks and coordinates at four widths × two motion settings, native keyboard and touch, draft isolation, invalid remainder after modulus change, exact zero and last-position alignments, history, strict viewport and scrollable local table, custom404 and page errors. The initial hosted evidence is recorded below.
 
 ## Sources and limits
 
 Cornell mathematics [number theory notes](https://pi.math.cornell.edu/~hatcher/TN/TNbook.pdf), section on simultaneous congruences, support the factual general congruence mathematics. All examples, artwork, code and UI are independently written; no copied source, diagrams or text. NASA Space Apps Create Your Own Challenge is broad independent educational inspiration only, not entry or affiliation. No external runtime, persistence, private information, audio or deployment service beyond static Pages.
 
 [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified deployment — 29 December 2026
+
+Exact original commit `513a87758bb08560d7cd0f4458a11123e144a696` passed [Pages verification and deployment](https://github.com/brajesh31-dev/residue-alignment-register/actions/runs/52542078662) and [CodeQL](https://github.com/brajesh31-dev/residue-alignment-register/actions/runs/52542078584). A separate two-counter cycle and repeated-subtraction oracle verified all 1,936 settings, 57,176 symbolic positions and 70,728 comparisons. Actual live default period 12, gcd 2, A=1/5/9, B=3/9, shared 9; the shared line was at x=249.090909. Incompatible draft did not change the applied state until Apply; Undo restored it. Native modulus changes retained the remainder and flagged invalid bounds. Coprime, equal-modulus, zero and final-position presets produced exact marks and coordinates. Reset restored the initial state and empty history. See [test evidence](docs/TESTING.md).
