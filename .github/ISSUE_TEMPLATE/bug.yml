@@ -1,0 +1,16 @@
+name: Alignment or layout discrepancy
+description: Report reproducible symbolic integer behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: values
+    attributes:
+      label: Symbolic moduli and remainders, draft or applied
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed exact marks, browser and viewport
+    validations:
+      required: true
